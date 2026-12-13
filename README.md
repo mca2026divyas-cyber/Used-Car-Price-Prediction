@@ -77,7 +77,6 @@ Used_Car_Price_Prediction/
 ├── src/
 │   └── main.py
 │
-├── .venv/
 ├── DATA_DICTIONARY.md
 ├── README.md
 ├── REPORT_TEMPLATE.md
